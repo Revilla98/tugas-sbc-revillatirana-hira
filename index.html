@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HIRA – Tumbuh Bersama, Berdampak Nyata</title>
+<meta name="description" content="HIRA Learning Kit: pembelajaran berbasis Montessori dan nilai-nilai Islam untuk anak usia 0–7 tahun.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<meta property="og:title" content="HIRA – Tumbuh Bersama, Berdampak Nyata">
+<meta property="og:description" content="Learning Kit berbasis Montessori dan nilai-nilai Islam untuk anak usia 0–7 tahun.">
+<meta property="og:image" content="assets/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FDFAF3;--ink:#23403c;--teal:#3B6560;--sage:#7FA577;--gold:#F2C45A;--sand:#E9DCC6;--soft:#F4EEDF;--mut:#5d716d;--line:#e3d9c3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#FDFAF3;--ink:#23403c}}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 100px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Nunito Sans",system-ui,sans-serif}
+h1,h2,h3,h4{font-family:"Bricolage Grotesque","Nunito Sans",system-ui,sans-serif;color:var(--teal);line-height:1.15;margin:0}
+h1{font-size:clamp(2.2rem,5vw,3.8rem)}h2{font-size:clamp(1.7rem,3.4vw,2.5rem)}h3{font-size:1.2rem}
+p{margin:0}a{color:inherit}img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.sec{padding:76px 0}.sec.soft{background:var(--soft)}.sec.dark{background:var(--teal);color:#fff}.sec.dark h2,.sec.dark h3{color:#fff}
+.head{max-width:640px;margin:0 auto 40px;text-align:center}.head p{color:var(--mut);margin-top:12px}.dark .head p{color:#d4e2df}
+.kick{display:inline-block;font-weight:700;font-size:.85rem;color:var(--sage);margin-bottom:8px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;border:2px solid var(--teal);cursor:pointer;font:inherit;font-weight:700;transition:background .2s}
+.btn:hover{background:var(--ink)}.btn.alt{background:transparent;color:var(--teal)}.btn.alt:hover{background:var(--soft)}.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}.btn.sp{background:#EE4D2D;border-color:#EE4D2D}.btn.sm{padding:9px 20px;font-size:.9rem}
+.top{background:var(--teal);color:#fff;font-size:.88rem;text-align:center;padding:7px 12px}.top a{color:var(--gold);font-weight:700;text-decoration:none}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--teal);z-index:40}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(253,250,243,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;height:76px}
+.nav .logo img{height:62px;width:auto;mix-blend-mode:multiply}
+.menu{display:flex;gap:4px;list-style:none;margin:0;padding:0;align-items:center}
+.menu>li{position:relative}
+.menu>li>a,.menu>li>button{font:600 .95rem "Nunito Sans",sans-serif;color:var(--ink);background:none;border:0;padding:12px 11px;cursor:pointer;text-decoration:none;display:block;border-radius:10px}
+.menu>li>button::after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px);margin-left:7px}
+.menu>li:hover>a,.menu>li:hover>button{color:var(--sage)}
+.dd{position:absolute;left:0;top:100%;min-width:230px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px;list-style:none;margin:0;box-shadow:0 18px 40px rgba(35,64,60,.14);display:none}
+.menu li:hover>.dd,.menu li:focus-within>.dd,.menu li.open>.dd{display:block}
+.dd a{display:block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;font-size:.93rem}.dd a:hover{background:var(--soft);color:var(--teal)}
+.burger{display:none;background:none;border:2px solid var(--teal);color:var(--teal);border-radius:12px;padding:8px 14px;font:700 .9rem "Nunito Sans";cursor:pointer}
+@media(max-width:1020px){.burger{display:block}.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);flex-direction:column;align-items:stretch;padding:10px 20px 20px;border-bottom:1px solid var(--line);max-height:75vh;overflow:auto}.menu.on{display:flex}.dd{position:static;display:block;box-shadow:none;border:0;background:none;padding:0 0 6px 12px}.menu>li>button::after{display:none}.nav>.btn{display:none}}
+.slides{position:relative;overflow:hidden;background:var(--soft)}
+.slide{display:none;padding:56px 0 64px}.slide.on{display:block}
+.slide .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.slide:nth-child(2){background:#FBEFC9}.slide:nth-child(3){background:#E4EDDD}
+.slide p.lead{font-size:1.15rem;color:var(--mut);margin:18px 0 28px;max-width:30em}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.arch{border-radius:999px 999px 28px 28px;overflow:hidden;background:var(--sand);aspect-ratio:4/5;max-width:420px;margin-left:auto;width:100%}
+.arch img{width:100%;height:100%;object-fit:cover}
+.rect{border-radius:28px;overflow:hidden;margin-left:auto;max-width:520px;width:100%}.rect img{width:100%}
+.dots{display:flex;gap:10px;justify-content:center;padding-bottom:22px;background:inherit}
+.dots button{width:11px;height:11px;border-radius:50%;border:0;background:var(--sand);cursor:pointer;padding:0}.dots button.on{background:var(--teal);width:30px;border-radius:9px}
+@media(max-width:860px){.slide .wrap{grid-template-columns:1fr}.arch,.rect{margin:0 auto}.arch{max-width:320px}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.cards.c4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.cards,.cards.c4{grid-template-columns:1fr 1fr}}@media(max-width:560px){.cards,.cards.c4{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:8px;text-decoration:none}
+.card p{color:var(--mut);font-size:.96rem}.card .age{display:inline-block;align-self:flex-start;background:#FBEFC9;color:var(--teal);font-weight:700;font-size:.82rem;padding:3px 12px;border-radius:999px}
+.card .go{margin-top:auto;padding-top:10px;color:var(--teal);font-weight:700}
+a.card:hover{border-color:var(--sage);box-shadow:0 12px 30px rgba(59,101,96,.1)}
+.band .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.band.rev .wrap>:first-child{order:2}
+.band .ph{border-radius:28px;overflow:hidden}.band p.lead{color:var(--mut);margin:14px 0 22px}.dark.band p.lead{color:#d4e2df}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 26px}
+.trio div{background:rgba(255,255,255,.7);border-radius:18px;padding:14px 10px;text-align:center;font-weight:700;font-size:.88rem;line-height:1.3;color:var(--teal)}
+.dark .trio div{background:rgba(255,255,255,.12);color:#fff}
+.trio svg{width:30px;height:30px;margin:0 auto 6px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:860px){.band .wrap{grid-template-columns:1fr}.band.rev .wrap>:first-child{order:0}}
+.path{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;align-items:end;margin-bottom:30px}
+.path button{font:inherit;cursor:pointer;background:none;border:0;padding:0;text-align:center;color:var(--mut)}
+.path .stem{display:flex;align-items:flex-end;justify-content:center;height:150px;border-bottom:3px solid var(--sand)}
+.path svg{fill:var(--sage);transition:fill .2s,transform .2s;transform-origin:bottom}
+.path .age{display:block;margin-top:8px;font-family:"Bricolage Grotesque",sans-serif;font-weight:700}
+.path .nm{display:block;font-size:.8rem;line-height:1.3}
+.path button[aria-selected=true]{color:var(--teal)}.path button[aria-selected=true] svg{fill:var(--gold)}.path button[aria-selected=true] .stem{border-color:var(--teal)}
+.panel{background:#fff;border-radius:28px;padding:38px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;box-shadow:0 18px 50px rgba(59,101,96,.1)}
+.panel .meta{color:var(--sage);font-weight:700;font-size:.92rem}.panel h3{font-size:1.8rem}.panel .th{font-weight:700;margin:6px 0 12px}
+.panel h4{margin:20px 0 6px;font-size:.98rem}.panel ul{margin:0;padding-left:20px;color:var(--mut)}
+.panel .val{background:var(--soft);border-radius:20px;padding:24px}.panel .val h4{margin-top:0}.panel .q{margin-top:12px;font-style:italic;color:var(--teal)}
+@media(max-width:860px){.panel{grid-template-columns:1fr;padding:24px}.path{gap:4px}.path .nm{display:none}.path .stem{height:110px}}
+.pg{padding:60px 0 20px;text-align:center;background:var(--soft)}.pg p{max-width:600px;margin:12px auto 0;color:var(--mut)}
+.prose{max-width:720px;margin:0 auto}.prose p{margin:0 0 16px}.prose h2{margin:0 0 14px;font-size:1.9rem}
+.prose blockquote{margin:22px 0;padding:6px 0 6px 20px;border-left:4px solid var(--gold);font-weight:600;color:var(--teal)}
+.post{max-width:720px;margin:0 auto}.post h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:6px 0 10px}.post .sub{font-size:1.15rem;color:var(--mut);margin-bottom:26px}
+.post h2{font-size:1.45rem;margin:30px 0 10px}.post h3{font-size:1.1rem;margin:20px 0 4px}.post p{margin:0 0 14px}.post ul,.post ol{padding-left:22px;margin:0 0 16px}.post li{margin:4px 0}
+.post .sig{margin-top:30px;padding:18px 22px;background:var(--soft);border-radius:18px;color:var(--teal);font-weight:700}
+.chars{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.chars span{background:var(--soft);border:1px solid var(--line);padding:6px 16px;border-radius:999px;font-weight:700;font-size:.9rem;color:var(--teal)}
+.parts{list-style:none;margin:0;padding:0;counter-reset:p}.parts li{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);counter-increment:p}
+.parts li::before{content:counter(p);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700}
+.parts b{display:block;color:var(--teal)}.parts span{color:var(--mut);font-size:.95rem}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}.tabs button{font:700 .92rem "Nunito Sans";padding:9px 20px;border-radius:999px;border:2px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer}.tabs button[aria-selected=true]{background:var(--teal);color:#fff}
+.rv{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px}.rv p{font-size:.98rem;color:var(--ink)}.rv b{display:block;color:var(--teal)}.rv small{color:var(--mut)}
+.stars{display:flex;gap:3px}.stars svg{width:20px;height:20px;fill:var(--gold)}
+details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 22px;margin-bottom:10px}summary{font-weight:700;color:var(--teal);cursor:pointer}details p{margin-top:10px;color:var(--mut)}
+.ct{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.ct .c{border:1px solid rgba(255,255,255,.28);border-radius:24px;padding:26px}.ct h3{color:var(--gold)!important;margin-bottom:6px}.ct p,.ct a{color:#e5eeec;font-size:.96rem}
+@media(max-width:760px){.ct{grid-template-columns:1fr}}
+footer{background:var(--ink);color:#cbd9d6;padding:52px 0 30px;font-size:.93rem}
+footer .g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}footer h4{color:var(--gold);margin-bottom:10px}footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{color:#fff}
+footer .cr{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:.85rem}
+footer .lg{background:#FDFAF3;border-radius:16px;padding:6px 12px;display:inline-block;margin-bottom:14px}footer .lg img{height:70px;mix-blend-mode:multiply}
+@media(max-width:860px){footer .g{grid-template-columns:1fr 1fr}}@media(max-width:520px){footer .g{grid-template-columns:1fr}}
+[data-v]{display:none}[data-v].show{display:block}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lf" viewBox="0 0 40 60"><path d="M19 60h2V28h-2z"/><path d="M20 34C8 34 3 22 6 8c13 1 17 12 14 26Z"/><path d="M20 28C32 28 37 16 34 2 21 3 17 14 20 28Z"/></symbol><symbol id="st" viewBox="0 0 24 24"><path d="m12 2 2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6Z"/></symbol></svg>
+<div class="top">Belanja Learning Kit HIRA di Shopee dan TikTok Shop · <a href="#beli">Dapatkan sekarang</a></div>
+<header><div class="wrap nav"><a class="logo" href="#beranda" aria-label="HIRA beranda"><img data-i="logo" alt="HIRA – Tumbuh Bersama, Berdampak Nyata"></a>
+<button class="burger" id="bg" aria-expanded="false" aria-controls="mn">Menu</button>
+<ul class="menu" id="mn">
+<li><a href="#beranda">Beranda</a></li>
+<li><button type="button">Tentang HIRA</button><ul class="dd"><li><a href="#cerita">Cerita HIRA</a></li><li><a href="#filosofi">Filosofi</a></li><li><a href="#pendekatan">Pendekatan Belajar</a></li></ul></li>
+<li><button type="button">Produk</button><ul class="dd"><li><a href="#produk">Seluruh Produk</a></li><li><a href="#usia">Kategori Usia</a></li><li><a href="#paket">Paket Belajar</a></li></ul></li>
+<li><button type="button">Jelajahi Aktivitas</button><ul class="dd"><li><a href="#ide">Ide Bermain</a></li><li><a href="#panduan">Panduan Orang Tua</a></li><li><a href="#inspirasi">Inspirasi Belajar</a></li></ul></li>
+<li><button type="button">HIRA Journal</button><ul class="dd"><li><a href="#artikel">Artikel</a></li><li><a href="#tips">Tips Parenting</a></li><li><a href="#catatan">Catatan Tumbuh Kembang</a></li></ul></li>
+<li><a href="#review">Kata Teman HIRA</a></li>
+<li><button type="button">Hubungi Kami</button><ul class="dd"><li><a href="#faq">FAQ</a></li><li><a href="#kontak">Kontak</a></li><li><a href="#kerjasama">Kerja Sama</a></li></ul></li></ul>
+<a class="btn sm" href="#beli">Belanja</a></div></header>
+<main>
+<!-- BERANDA -->
+<section data-v="home" id="beranda" style="padding:0"><div class="slides" id="sl">
+<div class="slide on"><div class="wrap"><div><span class="kick">HIRA Learning Kit</span><h1>Belajar, bermain, dan bertumbuh bersama HIRA</h1><p class="lead">Pembelajaran menyenangkan berbasis Montessori dan nilai-nilai Islam untuk anak usia 0–7 tahun.</p><div class="cta"><a class="btn" href="#beli">Belanja sekarang</a><a class="btn alt" href="#produk">Lihat produk</a></div></div><div class="arch"><img data-i="hero" alt="Ibu dan anak bermain kartu Aku Mandiri"></div></div></div>
+<div class="slide"><div class="wrap"><div><span class="kick">Islamic Montessori Learning Kit</span><h1>6 area pembelajaran untuk tumbuh kembang optimal</h1><p class="lead">Culture, Islamic Studies, Practical Life, Sensori, Bahasa, dan Matematika.</p><div class="cta"><a class="btn" href="#inspirasi">Jelajahi area belajar</a></div></div><div class="arch"><img data-i="girl" alt="Anak bermain balok kayu"></div></div></div>
+<div class="slide"><div class="wrap"><div><span class="kick">Paket Belajar</span><h1>Satu kotak, enam komponen untuk belajar bersama</h1><p class="lead">Bahan bermain, kartu aktivitas, kartu dialog iman, bookish play, panduan orang tua, dan catatan pengamatan.</p><div class="cta"><a class="btn" href="#paket">Lihat isi kit</a></div></div><div class="rect"><img data-i="kit" alt="HIRA Learning Kit"></div></div></div>
+<div class="dots" id="dt"></div></div></section>
+
+<section class="sec" data-v="home"><div class="wrap"><div class="head"><span class="kick">PRODUK</span><h2>Enam koleksi untuk setiap tahap usia</h2><p>Dari bayi hingga siap berkarya: pilih koleksi yang sesuai langkah tumbuh si kecil.</p></div><div class="cards" id="cl"></div></div></section>
+
+<section class="sec soft band" data-v="home"><div class="wrap"><div><span class="kick">Learning Kit</span><h2>Montessori dan nilai Islam, dalam satu pengalaman bermain</h2><p class="lead">Melalui permainan konkret, eksplorasi sensoris, aktivitas Practical Life, dan dialog keimanan, HIRA membantu orang tua mendampingi tumbuh kembang anak secara lebih bermakna.</p>
+<div class="trio"><div><svg viewBox="0 0 36 36"><path d="M18 31V15M18 20c-7 0-10-5-9-11 7 0 10 4 9 11ZM18 17c6 0 9-4 8-10-6 0-9 4-8 10Z"/></svg>Kemandirian dan kreativitas</div><div><svg viewBox="0 0 36 36"><path d="M18 30S5 22 5 13a7 7 0 0 1 13-3 7 7 0 0 1 13 3c0 9-13 17-13 17Z"/></svg>Nilai-nilai Islam</div><div><svg viewBox="0 0 36 36"><path d="M5 31h26M9 31V19m9 12V9m9 22V15"/></svg>Tumbuh kembang anak</div></div>
+<a class="btn" href="#beli">Belanja sekarang</a></div><div class="ph"><img data-i="girl" alt="Anak bermain balok"></div></div></section>
+
+<section class="sec" data-v="home"><div class="wrap"><div class="head"><span class="kick">HIRA JOURNAL</span><h2>Temani setiap langkah kecil dengan pengetahuan dan makna</h2></div><div class="cards">
+<a class="card" href="#artikel"><span class="age">Artikel</span><h3>Anak tidak hanya butuh diajar, tetapi juga diberi kesempatan mengalami</h3><p>Mengapa pengalaman konkret penting dalam proses belajar anak usia dini?</p><span class="go">Baca artikel</span></a>
+<a class="card" href="#tips"><span class="age">Tips Parenting</span><h3>Jangan terburu-buru membantu anak!</h3><p>5 cara sederhana melatih kemandirian anak di rumah.</p><span class="go">Baca tips</span></a>
+<a class="card" href="#catatan"><span class="age">Catatan Tumbuh Kembang</span><h3>Mengapa meronce bisa menjadi fondasi kemampuan menulis anak?</h3><p>Aktivitas sederhana yang membantu mempersiapkan keterampilan motorik halus.</p><span class="go">Baca catatan</span></a></div></div></section>
+
+<section class="sec soft" data-v="home" id="review"><div class="wrap"><div class="head"><span class="kick">KATA TEMAN HIRA</span><h2>Cerita dari orang tua, pendidik, dan komunitas</h2></div>
+<div class="tabs" id="rt" role="tablist"></div><div class="cards" id="rl" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))"></div></div></section>
+
+<section class="sec dark" data-v="home" id="beli"><div class="wrap" style="text-align:center;max-width:760px"><h2>Yuk, temani si kecil belajar bersama HIRA</h2><p style="margin:14px 0 28px;color:#d4e2df">Belanja mudah di marketplace favoritmu, atau tanya langsung lewat WhatsApp.</p><div class="cta" style="justify-content:center"><a class="btn sp" href="https://shopee.co.id/" target="_blank" rel="noopener">Shopee – HIRA Official Store</a><a class="btn gold" href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok Shop – HIRA Official Store</a><a class="btn alt" style="color:#fff;border-color:#fff" href="https://wa.me/6281380427785" target="_blank" rel="noopener">Tanya via WhatsApp</a></div></div></section>
+
+<!-- TENTANG -->
+<div data-v="tentang" class="pg"><div class="wrap"><span class="kick">TENTANG HIRA</span><h1>Tumbuh Bersama, Berdampak Nyata</h1><p>Brand edukasi untuk anak usia 0–7 tahun yang tumbuh dari keyakinan bahwa ilmu menumbuhkan potensi dan menghasilkan perubahan.</p></div></div>
+<section class="sec" data-v="tentang" id="cerita"><div class="wrap prose"><span class="kick">CERITA HIRA</span><h2>Dari Gua Hira, untuk generasi yang terus belajar</h2><p>HIRA terinspirasi dari Gua Hira, tempat Nabi Muhammad ﷺ menerima wahyu pertama. HIRA mengangkat filosofi bahwa ilmu menjadi titik awal tumbuhnya pemahaman dan perubahan.</p><p>Melalui produk pendidikan yang kreatif, kontekstual, dan bermakna, HIRA ingin mendampingi anak-anak mengenali dunia, mengembangkan potensi, serta membangun kebiasaan baik sejak dini.</p><blockquote>Perubahan tidak selalu dimulai dari langkah besar. Terkadang, perubahan berawal dari satu pengetahuan baru, satu pemahaman yang tumbuh, dan satu tindakan kecil yang dilakukan dengan kesadaran.</blockquote>
+<div class="chars"><span>Insightful</span><span>Curious</span><span>Nurturing</span><span>Creative</span><span>Impactful</span></div></div></section>
+<section class="sec soft" data-v="tentang" id="filosofi"><div class="wrap prose"><span class="kick">FILOSOFI</span><h2>Makna di balik logo dan tagline</h2><p><b>Simbol H</b> menggambarkan ruang pertumbuhan dan jembatan gagasan. Dua sisi vertikalnya membentuk struktur yang kokoh, sementara bagian tengahnya memberi ruang bagi tunas dengan dua daun yang tumbuh ke atas. Lingkaran emas di atasnya menyerupai matahari yang menyinari pertumbuhan, sekaligus mengingatkan pada kepala manusia: manusia yang sedang bertumbuh.</p><p><b>Warna hijau</b> memberi kesan tenang, stabil, profesional, dan tepercaya. <b>Beige keemasan</b> menghadirkan kehangatan yang natural dan manusiawi.</p><p><b>Tumbuh Bersama:</b> HIRA menjadi teman perjalanan belajar anak, orang tua, dan pendidik. <b>Berdampak Nyata:</b> setiap pengalaman belajar diharapkan menghasilkan perubahan yang bisa diterapkan, seperti kemandirian, rasa ingin tahu, tanggung jawab, dan kepedulian.</p></div></section>
+<section class="sec" data-v="tentang" id="pendekatan"><div class="wrap"><div class="head"><span class="kick">PENDEKATAN BELAJAR</span><h2>Konkret, eksploratif, dan bernilai</h2><p>Belajar bukan sekadar mengumpulkan informasi, melainkan memahami, menemukan makna, dan menerapkan pengetahuan dalam kehidupan.</p></div><div class="cards" id="ar"></div></div></section>
+
+<!-- PRODUK -->
+<div data-v="produk" class="pg"><div class="wrap"><span class="kick">PRODUK</span><h1>HIRA Learning Kit</h1><p>Berbasis pendekatan Montessori dan nilai-nilai Islam untuk anak usia 0–7 tahun.</p></div></div>
+<section class="sec" data-v="produk" id="produk"><div class="wrap"><div class="head"><h2>Seluruh Produk</h2></div><div class="cards" id="cl2"></div></div></section>
+<section class="sec soft" data-v="produk" id="usia"><div class="wrap"><div class="head"><h2>Kategori Usia</h2><p>Pilih usia anak untuk melihat tema, aktivitas, dan sentuhan nilai Islam.</p></div><div class="path" role="tablist" id="tb"></div><div class="panel" id="pn" role="tabpanel" aria-live="polite"></div></div></section>
+<section class="sec band" data-v="produk" id="paket"><div class="wrap"><div class="ph"><img data-i="kit" alt="Isi HIRA Learning Kit"></div><div><span class="kick">PAKET BELAJAR</span><h2>Apa saja di dalam Learning Kit?</h2><ol class="parts" style="margin-top:18px">
+<li><div><b>Bahan bermain</b><span>Material Montessori dan alat eksplorasi sesuai kategori usia.</span></div></li><li><div><b>Kartu aktivitas</b><span>Petunjuk aktivitas bersama orang tua.</span></div></li><li><div><b>Kartu dialog iman</b><span>Pertanyaan dan percakapan sederhana untuk mengenalkan nilai Islam.</span></div></li><li><div><b>Bookish play</b><span>Tujuan aktivitas, aspek perkembangan, dan cara memaksimalkan permainan.</span></div></li><li><div><b>Panduan orang tua</b><span>Petunjuk pendampingan, persiapan, dan cara memperkenalkan material.</span></div></li><li><div><b>Catatan pengamatan</b><span>Lembar untuk mencatat ketertarikan, proses, dan pengalaman anak.</span></div></li></ol><div class="cta" style="margin-top:22px"><a class="btn" href="#beli">Belanja sekarang</a></div></div></div></section>
+
+<!-- JELAJAH -->
+<div data-v="jelajah" class="pg"><div class="wrap"><span class="kick">JELAJAHI AKTIVITAS</span><h1>Bermain, belajar, bertumbuh</h1><p>Ide kegiatan, panduan pendampingan, dan inspirasi belajar untuk Ayah Bunda.</p></div></div>
+<section class="sec" data-v="jelajah" id="ide"><div class="wrap"><div class="head"><h2>Ide Bermain</h2><p>Lima aktivitas di setiap koleksi, sesuai tahap usia anak.</p></div><div class="cards" id="ib"></div></div></section>
+<section class="sec soft" data-v="jelajah" id="panduan"><div class="wrap"><div class="head"><h2>Panduan Orang Tua</h2><p>Setiap kit dilengkapi panduan agar Ayah Bunda siap mendampingi.</p></div><div class="cards"><div class="card"><h3>Persiapkan</h3><p>Panduan Orang Tua memuat petunjuk persiapan dan cara memperkenalkan material kepada anak.</p></div><div class="card"><h3>Dampingi</h3><p>Kartu Aktivitas dan Bookish Play menjelaskan cara melakukan aktivitas bersama, tujuan, serta aspek perkembangan yang dilatih.</p></div><div class="card"><h3>Amati</h3><p>Catatan Pengamatan membantu Ayah Bunda mencatat ketertarikan, proses, dan pengalaman anak selama bermain.</p></div></div></div></section>
+<section class="sec" data-v="jelajah" id="inspirasi"><div class="wrap"><div class="head"><h2>Inspirasi Belajar</h2><p>Contoh percakapan iman dari setiap koleksi untuk membuka obrolan hangat bersama anak.</p></div><div class="cards" id="ip"></div></div></section>
+
+<!-- JOURNAL -->
+<section class="sec" data-v="journal" id="journal"><div class="wrap"><div class="head"><span class="kick">HIRA JOURNAL</span><h1>Ruang baca HIRA</h1><p>Temani setiap langkah kecil tumbuh kembang anak dengan pengetahuan dan makna.</p></div><div class="cards">
+<a class="card" href="#artikel"><span class="age">Artikel · Ruang Baca HIRA</span><h3>Anak tidak hanya butuh diajar, tetapi juga diberi kesempatan mengalami</h3><span class="go">Baca</span></a><a class="card" href="#tips"><span class="age">Tips Parenting · Teman Tumbuh Orang Tua</span><h3>Jangan terburu-buru membantu anak!</h3><span class="go">Baca</span></a><a class="card" href="#catatan"><span class="age">Catatan Tumbuh Kembang · Setiap Anak Punya Cerita</span><h3>Mengapa meronce bisa menjadi fondasi kemampuan menulis anak?</h3><span class="go">Baca</span></a></div></div></section>
+
+<section class="sec" data-v="artikel" id="artikel"><article class="wrap post"><span class="kick">ARTIKEL · RUANG BACA HIRA</span><h1>Anak tidak hanya butuh diajar, tetapi juga diberi kesempatan mengalami</h1><p class="sub">Mengapa pengalaman konkret menjadi bagian penting dalam proses belajar anak usia dini?</p>
+<p>Pernahkah Ayah Bunda melihat anak begitu antusias menuangkan air dari satu gelas ke gelas lainnya, menyusun balok berulang kali, atau sibuk memindahkan benda dari satu wadah ke wadah lain?</p><p>Bagi orang dewasa, aktivitas tersebut mungkin terlihat sederhana. Bahkan terkadang dianggap hanya bermain tanpa tujuan.</p><p>Padahal, di balik aktivitas sederhana itu, anak sedang membangun pemahamannya tentang dunia.</p>
+<h2>Belajar Dimulai dari Pengalaman</h2><p>Anak usia dini belum sepenuhnya memahami konsep abstrak melalui penjelasan verbal. Mereka membutuhkan pengalaman nyata untuk mengenali, membandingkan, dan memahami sesuatu.</p><p>Misalnya, ketika anak belajar tentang ukuran. Daripada hanya menunjukkan gambar benda besar dan kecil, Ayah Bunda bisa memberikan dua benda dengan ukuran berbeda dan mengajak anak membandingkannya secara langsung.</p><p>Anak melihat, menyentuh, memegang, dan mencoba. Dari pengalaman tersebut, konsep besar dan kecil perlahan terbentuk dalam pikirannya.</p><p>Inilah salah satu prinsip penting dalam pendekatan Montessori: memberikan kesempatan kepada anak untuk belajar melalui pengalaman konkret dan eksplorasi mandiri.</p>
+<h2>Mengapa Pengalaman Konkret Penting?</h2><p>Melalui aktivitas langsung, anak berkesempatan untuk:</p><ol><li>Mengembangkan koordinasi mata dan tangan.</li><li>Melatih konsentrasi dan ketekunan.</li><li>Mengenali hubungan sebab dan akibat.</li><li>Mengembangkan kemampuan memecahkan masalah.</li><li>Membangun rasa percaya diri melalui keberhasilan yang dialami sendiri.</li></ol><p>Prosesnya mungkin terlihat sederhana, tetapi pengalaman tersebut menjadi fondasi bagi pembelajaran yang lebih kompleks.</p>
+<h2>Lalu, Apa yang Bisa Dilakukan Orang Tua?</h2><p>Tidak perlu selalu menyediakan aktivitas yang rumit atau mahal. Ajak anak melakukan kegiatan sehari-hari seperti:</p><ul><li>Menuangkan air ke dalam gelas.</li><li>Memisahkan benda berdasarkan warna.</li><li>Mengelompokkan sendok dan garpu.</li><li>Menyiram tanaman.</li><li>Melipat pakaian sederhana.</li></ul><p>Berikan kesempatan kepada anak untuk mencoba. Tidak perlu buru-buru membetulkan setiap kesalahan selama aktivitas berlangsung aman.</p>
+<h2>Belajar Juga Mengajarkan Kita Tentang Syukur</h2><p>Dalam Islam, proses belajar dapat menjadi jalan untuk mengenal kebesaran Allah. Saat anak mengamati tanaman tumbuh, mengenal berbagai bentuk ciptaan Allah, atau memahami bahwa air dibutuhkan makhluk hidup, orang tua dapat mengajak anak berdialog sederhana tentang nikmat dan kebesaran-Nya.</p><p>Sebab, pendidikan bukan hanya tentang menambah pengetahuan, tetapi juga membangun cara pandang dan kepribadian.</p><p>Anak tidak harus selalu diberi tahu bagaimana dunia bekerja. Terkadang, mereka hanya membutuhkan kesempatan untuk mengalaminya sendiri.</p><div class="sig">HIRA — Growing Little Minds, Building Meaningful Values.</div><p style="margin-top:24px"><a class="btn alt sm" href="#journal">Kembali ke HIRA Journal</a></p></article></section>
+
+<section class="sec" data-v="tips" id="tips"><article class="wrap post"><span class="kick">TIPS PARENTING · TEMAN TUMBUH ORANG TUA</span><h1>Jangan terburu-buru membantu anak!</h1><p class="sub">5 cara sederhana melatih kemandirian anak di rumah.</p>
+<p>“Bundaaa, bantuin!”</p><p>Kalimat ini mungkin sering Ayah Bunda dengar ketika anak sedang memakai sepatu, merapikan mainan, atau mencoba menuangkan minumannya sendiri.</p><p>Sebagai orang tua, tentu ada keinginan untuk segera membantu. Apalagi ketika melihat anak kesulitan atau membutuhkan waktu lebih lama. Namun, sesekali cobalah menahan diri untuk tidak langsung mengambil alih.</p><p>Anak membutuhkan kesempatan untuk mencoba agar kemampuan dan rasa percaya dirinya berkembang.</p>
+<h2>5 Cara Melatih Kemandirian Anak</h2>
+<h3>1. Berikan Kesempatan Mencoba</h3><p>Biarkan anak mencoba memakai sepatu, membuka tas, atau mengenakan pakaian sendiri. Tidak masalah jika belum sempurna.</p>
+<h3>2. Siapkan Lingkungan yang Mendukung</h3><p>Letakkan barang-barang yang sering digunakan anak di tempat yang mudah dijangkau. Misalnya, rak sepatu rendah, gantungan tas, dan wadah mainan.</p>
+<h3>3. Gunakan Instruksi Sederhana</h3><p>Hindari terlalu banyak memberikan arahan sekaligus. Coba katakan, “Setelah bermain, yuk kita masukkan balok ke dalam keranjang.”</p>
+<h3>4. Berikan Waktu, Jangan Terburu-buru</h3><p>Anak membutuhkan waktu lebih lama untuk menyelesaikan pekerjaan sederhana. Berikan ruang agar mereka dapat menyelesaikannya dengan ritme sendiri.</p>
+<h3>5. Apresiasi Prosesnya</h3><p>Alih-alih hanya mengatakan “Pintar!”, berikan apresiasi yang lebih spesifik. Misalnya, “Masyaallah, tadi kamu mencoba memakai sepatu sendiri sampai selesai.”</p>
+<h2>Catatan untuk Ayah Bunda</h2><p>Melatih kemandirian bukan berarti membiarkan anak menghadapi semuanya sendirian. Anak tetap membutuhkan pendampingan, arahan, dan rasa aman dari orang dewasa.</p><p>Dalam pendekatan Montessori, orang dewasa berperan menyiapkan lingkungan dan memberikan bantuan secukupnya agar anak memiliki kesempatan melakukan sesuatu secara mandiri.</p><p>Ingat, tujuan kita bukan membuat anak cepat bisa, tetapi membantu mereka bertumbuh menjadi pribadi yang mampu dan percaya diri.</p><div class="sig">🌱 Little hands can do meaningful things!</div><p style="margin-top:24px"><a class="btn alt sm" href="#journal">Kembali ke HIRA Journal</a></p></article></section>
+
+<section class="sec" data-v="catatan" id="catatan"><article class="wrap post"><span class="kick">CATATAN TUMBUH KEMBANG · SETIAP ANAK PUNYA CERITA</span><h1>Mengapa meronce bisa menjadi fondasi kemampuan menulis anak?</h1><p class="sub">Aktivitas sederhana yang membantu mempersiapkan keterampilan motorik halus.</p>
+<p>Pernah melihat anak memasukkan manik-manik ke dalam tali satu per satu? Aktivitas ini mungkin terlihat seperti permainan biasa. Namun, meronce melibatkan beberapa kemampuan penting yang mendukung perkembangan anak. Salah satunya adalah keterampilan motorik halus.</p>
+<h2>Apa yang Terjadi Saat Anak Meronce?</h2><p>Ketika anak mengambil manik-manik, mengarahkannya ke lubang, lalu memasukkan tali, ada beberapa kemampuan yang sedang digunakan.</p>
+<h3>1. Koordinasi Mata dan Tangan</h3><p>Anak belajar mengoordinasikan apa yang dilihat dengan gerakan tangannya agar tali dapat masuk ke lubang manik-manik.</p>
+<h3>2. Kekuatan dan Kelenturan Jari</h3><p>Gerakan menjepit, memegang, dan menarik tali melibatkan otot-otot kecil pada jari dan tangan.</p>
+<h3>3. Konsentrasi</h3><p>Anak perlu memperhatikan posisi lubang dan arah tali agar berhasil memasukkan manik-manik.</p>
+<h3>4. Koordinasi Gerakan</h3><p>Anak belajar mengatur gerakan kedua tangannya. Satu tangan memegang manik-manik, sementara tangan lainnya mengarahkan tali.</p>
+<h2>Apa Hubungannya dengan Kemampuan Menulis?</h2><p>Menulis bukan sekadar mengenal huruf dan meniru bentuknya. Anak juga membutuhkan kesiapan fisik, terutama kontrol tangan dan jari, koordinasi mata-tangan, serta kemampuan mengendalikan gerakan.</p><p>Aktivitas seperti meronce dapat menjadi salah satu pengalaman untuk mendukung perkembangan keterampilan tersebut. Namun, penting dipahami bahwa meronce bukan satu-satunya penentu kesiapan menulis. Anak juga membutuhkan berbagai pengalaman motorik halus dan aktivitas pramenulis lainnya.</p>
+<h2>Aktivitas yang Bisa Dicoba di Rumah</h2><p>Ayah Bunda dapat mengenalkan aktivitas sesuai usia dan kemampuan anak, misalnya:</p><ul><li>Memasukkan sedotan berukuran besar ke tali.</li><li>Meronce bentuk-bentuk sederhana.</li><li>Memindahkan benda menggunakan penjepit.</li><li>Memasukkan kancing berukuran besar ke wadah.</li><li>Meremas dan membentuk adonan.</li></ul><p><b>Pastikan ukuran benda sesuai usia anak dan aktivitas selalu dalam pengawasan orang dewasa untuk menghindari risiko tersedak.</b></p>
+<h2>Tidak Semua Proses Harus Berakhir dengan Hasil Sempurna</h2><p>Ada anak yang mampu memasukkan banyak manik-manik dalam satu waktu. Ada pula yang masih kesulitan mengarahkan tali ke lubang. Keduanya sedang belajar.</p><p>Jangan hanya melihat berapa banyak manik-manik yang berhasil dironce. Perhatikan juga bagaimana anak mencoba, mengulang, dan menemukan caranya sendiri.</p><p>Sebab, tumbuh kembang bukan perlombaan untuk menjadi paling cepat. Setiap keterampilan memiliki proses dan waktunya masing-masing.</p><div class="sig">HIRA Journal — Memahami proses kecil di balik tumbuh kembang yang besar.</div><p style="margin-top:24px"><a class="btn alt sm" href="#journal">Kembali ke HIRA Journal</a></p></article></section>
+
+<!-- HUBUNGI -->
+<div data-v="hubungi" class="pg"><div class="wrap"><span class="kick">HUBUNGI KAMI</span><h1>Kami senang mendengar dari Ayah Bunda</h1><p>Pertanyaan seputar produk, pemesanan, atau kerja sama.</p></div></div>
+<section class="sec" data-v="hubungi" id="faq"><div class="wrap prose"><h2>FAQ</h2>
+<details><summary>Learning Kit HIRA untuk usia berapa?</summary><p>Untuk anak usia 0–7 tahun, dalam enam koleksi: 0–1, 1–2, 2–3, 3–4, 4–5, dan 5–7 tahun.</p></details>
+<details><summary>Apa saja isi Learning Kit?</summary><p>Bahan bermain, kartu aktivitas, kartu dialog iman, bookish play, panduan orang tua, dan catatan pengamatan.</p></details>
+<details><summary>Apakah orang tua perlu mendampingi?</summary><p>Ya. Aktivitas dirancang untuk dilakukan anak bersama orang tua, dan Panduan Orang Tua membantu persiapan serta pendampingan.</p></details>
+<details><summary>Di mana saya bisa membeli?</summary><p>Di Shopee dan TikTok Shop, melalui HIRA Official Store.</p></details>
+<details><summary>Apakah HIRA bisa untuk sekolah atau komunitas?</summary><p>Bisa. Hubungi kami lewat WhatsApp untuk membahas kerja sama.</p></details></div></section>
+<section class="sec dark" data-v="hubungi" id="kontak"><div class="wrap"><div class="head"><h2>Kontak</h2></div><div class="ct"><div class="c"><h3>WhatsApp</h3><p><a href="https://wa.me/6281380427785" target="_blank" rel="noopener">0813 8042 7785</a></p></div><div class="c"><h3>Instagram</h3><p><a href="https://www.instagram.com/belajarbarenghira" target="_blank" rel="noopener">@belajarbarenghira</a></p></div><div class="c"><h3>Alamat</h3><p>Jl. Jend. Sudirman Kav. 21, Setiabudi, RT.10/RW.1, Karet, Setiabudi, Kota Jakarta Selatan, DKI Jakarta 12920</p></div></div></div></section>
+<section class="sec" data-v="hubungi" id="kerjasama"><div class="wrap prose" style="text-align:center"><h2>Kerja Sama</h2><p>Sekolah Islam, komunitas parenting, dan lembaga pendidikan yang ingin menghadirkan program pengembangan anak berbasis nilai Islam bisa berdiskusi dengan kami.</p><a class="btn" href="https://wa.me/6281380427785" target="_blank" rel="noopener">Hubungi via WhatsApp</a></div></section>
+</main>
+<footer><div class="wrap"><div class="g"><div><span class="lg"><img data-i="logo" alt="HIRA"></span><p>Tumbuh Bersama, Berdampak Nyata.</p><p style="margin-top:10px">Jl. Jend. Sudirman Kav. 21, Setiabudi, RT.10/RW.1, Karet, Setiabudi, Kota Jakarta Selatan, DKI Jakarta 12920</p></div>
+<div><h4>Tentang HIRA</h4><a href="#cerita">Cerita HIRA</a><a href="#filosofi">Filosofi</a><a href="#pendekatan">Pendekatan Belajar</a></div><div><h4>Jelajahi</h4><a href="#produk">Produk</a><a href="#ide">Ide Bermain</a><a href="#artikel">HIRA Journal</a><a href="#review">Kata Teman HIRA</a></div><div><h4>Hubungi Kami</h4><a href="https://wa.me/6281380427785" target="_blank" rel="noopener">WhatsApp 0813 8042 7785</a><a href="https://www.instagram.com/belajarbarenghira" target="_blank" rel="noopener">Instagram</a><a href="#faq">FAQ</a></div></div><div class="cr">© HIRA. Growing Little Minds, Building Meaningful Values.</div></div></footer>
+<script>
+const IM={"logo": "assets/logo.png", "hero": "assets/hero.jpg", "girl": "assets/girl.jpg", "kit": "assets/kit.jpg"};
+document.querySelectorAll('[data-i]').forEach(e=>e.src=IM[e.dataset.i]);
+const D=[
+["Aku Mengenal Dunia","0–1 tahun","Lihat, Dengar, Sentuh!","Melalui sentuhan, penglihatan, pendengaran, dan interaksi dengan orang terdekat, bayi mulai mengenal lingkungannya.",["Mengenalkan tekstur, bentuk, warna, dan suara","Stimulasi sensoris sesuai tahap perkembangan","Mendukung koordinasi mata dan tangan"],["Sentuhan Pertamaku","Warna di Sekitarku","Dengar Suaranya","Aku Suka Meraih","Cermin Kecilku"],"Allah Menciptakan Pancaindra","“Masya Allah, ini tanganmu. Dengan tangan, kamu bisa menyentuh banyak benda. Siapa yang menciptakan tangan? Allah.”"],
+["Aku Suka Menjelajah","1–2 tahun","Ayo Lihat dan Temukan!","Rasa ingin tahu anak terlihat dari kebiasaan mengamati, menyentuh, menunjuk, dan mencoba benda di sekitarnya.",["Mengenal benda dan karakteristiknya","Mengenal sebab dan akibat sederhana","Memperkaya kosakata lewat pengalaman langsung"],["Cari Pasangannya","Bentuk di Sekitarku","Suara Hewan","Jelajah Alam","Masuk dan Keluar"],"Allah Menciptakan Banyak Hal Indah","“Lihat, ada kupu-kupu! Kupu-kupu punya sayap yang indah. Siapa yang menciptakan kupu-kupu? Allah.”"],
+["Aku Bisa Sendiri","2–3 tahun","Aku Bisa Melakukan Banyak Hal!","Anak mulai ingin melakukan banyak hal sendiri. Aktivitas Practical Life mengenalkan kemandirian lewat kegiatan sehari-hari.",["Melatih kemandirian dan motorik halus","Melatih konsentrasi dan kontrol gerakan","Mengenal keteraturan dan tanggung jawab"],["Aku Bisa Menuang","Aku Bisa Memindahkan","Aku Bisa Memakai","Aku Bisa Merapikan","Aku Bisa Membantu"],"Aku Belajar Menjaga Amanah","“Setelah bermain, mainannya kita rapikan, ya. Allah menyukai kebersihan. Yuk, kita jaga barang-barang kita.”"],
+["Aku Suka Berpikir","3–4 tahun","Ayo Amati dan Pecahkan!","Anak tertarik mengelompokkan, membandingkan, mencari pola, dan memahami hubungan antar hal lewat pengalaman konkret.",["Mengenal pola, urutan, bentuk, ukuran, dan jumlah","Mengembangkan klasifikasi dan observasi","Melatih pemecahan masalah sederhana"],["Kelompokkan Yuk!","Lanjutkan Polanya","Mana yang Berbeda?","Susun Ceritanya","Coba dan Temukan"],"Allah Menciptakan Segala Sesuatu dengan Teratur","“Perhatikan, ya. Bunga punya akar, batang, daun, dan bunga. Masya Allah, siapa yang mengatur semua ini?”"],
+["Aku Mengenal Allah","4–5 tahun","Masya Allah, Indah Ciptaan-Nya!","Anak mulai dapat diajak memahami konsep sederhana tentang Allah, ciptaan-Nya, nikmat, ibadah, dan adab.",["Mengenal Allah sebagai Pencipta dan nikmat-Nya","Mengenal adab dan kebiasaan ibadah sederhana","Belajar mengenali dan mengelola emosi"],["Allah Menciptakan Apa, Ya?","Nikmat Allah","Adab Sehari-hari","Aku Belajar Ibadah","Perasaanku Hari Ini"],"Mengenal Allah, Mencintai Kebaikan","“Ketika kita melihat hujan, kita bisa mengingat Allah. Allah memberikan hujan agar tanaman bisa tumbuh. Apa yang bisa kita lakukan untuk bersyukur?”"],
+["Aku Bisa Berkarya","5–7 tahun","Ayo Coba, Ciptakan, dan Berbagi!","Anak ingin mencoba ide baru, membuat sesuatu, dan menyelesaikan tantangan lewat proyek, eksperimen, dan aktivitas kreatif.",["Mengembangkan kreativitas dan berpikir kritis","Mengenal proses mencoba dan memperbaiki","Melatih kolaborasi dan kepedulian sosial"],["Ilmuwan Cilik","Aku Bisa Membangun","Ayo Pecahkan!","Proyek Alamku","Karyaku untuk Sesama"],"Aku Belajar Menjadi Anak yang Bermanfaat","“Kalau kita punya tanaman, bagaimana cara merawatnya? Allah menyukai kebaikan, termasuk menjaga lingkungan.”"]];
+const $=s=>document.querySelector(s),li=a=>a.map(x=>'<li>'+x+'</li>').join('');
+// kartu koleksi
+const cardHTML=D.map((d,i)=>'<a class="card" href="#usia" data-k="'+i+'"><span class="age">Usia '+d[1]+'</span><h3>HIRA – '+d[0]+'</h3><p>'+d[2]+'</p><span class="go">Lihat koleksi</span></a>').join('');
+$('#cl').innerHTML=cardHTML;$('#cl2').innerHTML=cardHTML;
+document.querySelectorAll('[data-k]').forEach(a=>a.addEventListener('click',()=>show(+a.dataset.k)));
+// pendekatan
+$('#ar').innerHTML=[["Culture","Mengenal budaya Islami"],["Islamic Studies","Menjelajahi ajaran Islam"],["Practical Life","Melatih kemandirian"],["Sensori","Mengenal dunia melalui indera"],["Bahasa","Berkomunikasi dengan bijak"],["Matematika","Berpikir logis dan sistematis"]].map(a=>'<div class="card"><h3>'+a[0]+'</h3><p>'+a[1]+'</p></div>').join('');
+// ide bermain & inspirasi
+$('#ib').innerHTML=D.map(d=>'<div class="card"><span class="age">'+d[1]+'</span><h3>'+d[0]+'</h3><ul style="margin:0;padding-left:20px;color:var(--mut);font-size:.95rem">'+li(d[5])+'</ul></div>').join('');
+$('#ip').innerHTML=D.map(d=>'<div class="card"><span class="age">'+d[1]+'</span><h3>'+d[6]+'</h3><p style="font-style:italic;color:var(--teal)">'+d[7]+'</p></div>').join('');
+// kategori usia
+const tb=$('#tb'),pn=$('#pn');
+function show(i){const d=D[i];[...tb.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+pn.innerHTML='<div><p class="meta">Usia '+d[1]+'</p><h3>'+d[0]+'</h3><p class="th">'+d[2]+'</p><p style="color:var(--mut)">'+d[3]+'</p><h4>Tujuan pembelajaran</h4><ul>'+li(d[4])+'</ul></div><div><div class="val"><h4>Aktivitas</h4><ul>'+li(d[5])+'</ul></div><div class="val" style="margin-top:16px"><h4>Sentuhan nilai Islam: '+d[6]+'</h4><p class="q">'+d[7]+'</p></div></div>'}
+D.forEach((d,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');const s=36+i*14;
+b.innerHTML='<span class="stem"><svg width="'+s+'" height="'+s*1.5+'" viewBox="0 0 40 60"><use href="#lf"/></svg></span><span class="age">'+d[1].replace(' tahun','')+' th</span><span class="nm">'+d[0].replace('Aku ','')+'</span>';
+b.onclick=()=>show(i);tb.appendChild(b)});show(0);
+// review
+const star='<svg><use href="#st"/></svg>',st='<div class="stars" role="img" aria-label="Rating 5 dari 5">'+star.repeat(5)+'</div>';
+const R={"Orang tua":[["Saptaria Sangganingrum","Bogor · anak usia 5 tahun","Awalnya saya mencari aktivitas yang bisa dilakukan anak tanpa harus selalu bergantung pada gadget. Ternyata, melalui HIRA, anak jadi lebih antusias mengeksplorasi dan saya juga belajar mendampingi tanpa terlalu banyak mengarahkan."],["Novita Dwijayanti","Pemalang · anak usia 3 tahun","Dulu Arka sering meminta bantuan saat melakukan hal sederhana. Sekarang dia mulai mencoba sendiri, lebih sabar menyelesaikan aktivitas, dan senang menunjukkan hasil karyanya kepada kami."]],
+"Sekolah / Pendidik":[["TKIT Cikal Cendekia","Yogyakarta","Learning kit HIRA memiliki pendekatan yang menarik karena menggabungkan pengalaman konkret, eksplorasi, dan pembiasaan kemandirian. Aktivitasnya dapat menjadi alternatif kegiatan belajar yang bermakna bagi anak usia dini."]],
+"Komunitas Parenting":[["Sekar Rinukti, S.Psi","Founder Komunitas Klasikzone, komunitas pendidikan dan keluarga","Kami melihat HIRA bukan sekadar menyediakan permainan edukatif, tetapi juga menghadirkan ide tentang bagaimana orang tua bisa membangun momen belajar yang berkualitas bersama anak di rumah."]]};
+const rt=$('#rt'),rl=$('#rl');
+function rshow(k){[...rt.children].forEach(b=>b.setAttribute('aria-selected',b.textContent===k));rl.innerHTML=R[k].map(r=>'<div class="rv">'+st+'<p>“'+r[2]+'”</p><div><b>'+r[0]+'</b><small>'+r[1]+'</small></div></div>').join('')}
+Object.keys(R).forEach(k=>{const b=document.createElement('button');b.type='button';b.textContent=k;b.setAttribute('role','tab');b.onclick=()=>rshow(k);rt.appendChild(b)});rshow("Orang tua");
+// slider
+const sl=[...document.querySelectorAll('.slide')],dt=$('#dt');let cur=0;
+function go(n){cur=n;sl.forEach((s,i)=>s.classList.toggle('on',i===n));[...dt.children].forEach((d,i)=>d.classList.toggle('on',i===n))}
+sl.forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Slide '+(i+1));b.onclick=()=>go(i);dt.appendChild(b)});go(0);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>go((cur+1)%sl.length),7000);
+// menu
+const mn=$('#mn'),bg=$('#bg');bg.onclick=()=>{const o=mn.classList.toggle('on');bg.setAttribute('aria-expanded',o)};
+mn.addEventListener('click',e=>{if(e.target.closest('a')){mn.classList.remove('on');bg.setAttribute('aria-expanded','false')}});
+// router (hash polos)
+const VM={cerita:'tentang',filosofi:'tentang',pendekatan:'tentang',produk:'produk',usia:'produk',paket:'produk',ide:'jelajah',panduan:'jelajah',inspirasi:'jelajah',journal:'journal',artikel:'artikel',tips:'tips',catatan:'catatan',faq:'hubungi',kontak:'hubungi',kerjasama:'hubungi',beranda:'home',review:'home',beli:'home'};
+function route(){const h=location.hash.slice(1),v=VM[h]||'home';
+document.querySelectorAll('[data-v]').forEach(e=>e.classList.toggle('show',e.dataset.v===v));
+const t=h&&document.getElementById(h);if(t&&!['beranda'].includes(h))t.scrollIntoView();else scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+</script></body></html>
